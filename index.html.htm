@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snow the Cat Cafe</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <style>
+        /* This handles the side-by-side layout for your products */
+        .product-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        .product {
+            background: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            max-width: 250px;
+        }
+        .product img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #4e342e;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body style="background-color: #fffaf8; font-family: sans-serif; color: #4e342e; padding: 20px;">
+    
+    <div style="text-align: center;">
+        <header id="home">
+            <h1> 
+                <img src="favicon.ico" alt="Cafe Icon" style="width: 40px; vertical-align: middle; margin-right: 10px;">
+                Snow the Cat Cafe 
+            </h1>
+            <p style="max-width: 800px; margin: 0 auto;">Snow the Cat Cafe offers cozy elegance with feline companionship, tasty food, and a classy ambiance. Relax with books, games, or work, enjoying delightful beverages in a tranquil space.</p>
+        </header>
+
+        <nav style="margin: 20px 0;">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <main>
+            <section id="about" style="margin-bottom: 40px;">
+                <h2>About Our Business</h2>
+                <p>A cozy, sun-filled sanctuary where the aroma of fresh espresso meets the gentle hum of contented purrs. It’s a whimsical retreat designed for slowing down.</p>
+            </section>
+
+            <section id="products">
+                <h2>Our Products</h2>
+                <div class="product-container">
+                    <div class="product">
+                        <img src="image_2f01bf.png" alt="Cat-puccino">
+                        <h3>Cat-puccino</h3>
+                        <p>A smooth espresso topped with thick, velvety foam and a cocoa-dusted paw print.</p>
+                    </div>
+
+                    <div class="product">
+                        <img src="image_2f0485.png" alt="Purr-velvet cupcake">
+                        <h3>Purr-velvet Cake</h3>
+                        <p>A rich, crimson cocoa sponge layered with silky cream cheese frosting.</p>
+                    </div>
+
+                    <div class="product">
+                        <img src="image_2f0467.png" alt="Meow-cha latte">
+                        <h3>Meowcha-Latte</h3>
+                        <p>A vibrant, whisk-beaten matcha blend with creamy milk and a hint of honey.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" style="margin-top: 40px;">
+                <h2>Contact Us</h2>
+                <div style="margin-bottom: 20px;">
+                    <p><strong>Phone:</strong> 0960 361 4389</p>
+                    <p><strong>Email:</strong> <a href="mailto:snowthecatcafe333@gmail.com" style="color: #4e342e;">snowthecatcafe333@gmail.com</a></p>
+                </div>
+
+                <form style="display: inline-block; text-align: left; background: #fdf5f2; padding: 20px; border-radius: 8px;">
+                    <label style="display: block; margin-bottom: 5px;">Name</label>
+                    <input type="text" style="width: 100%; margin-bottom: 10px;" required>
+                    
+                    <label style="display: block; margin-bottom: 5px;">Email</label>
+                    <input type="email" style="width: 100%; margin-bottom: 10px;" required>
+                    
+                    <label style="display: block; margin-bottom: 5px;">Message</label>
+                    <textarea rows="4" style="width: 100%; margin-bottom: 10px;" required></textarea>
+
+                    <button type="submit" style="background-color: #4e342e; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 4px;">Send</button>
+                </form>
+            </section>
+        </main>
+
+        <footer style="margin-top: 50px; font-size: 0.9em; opacity: 0.8;">
+            <p>© 2026 Snow the Cat Cafe</p>
+        </footer>
+    </div>
+
+</body>
+</html>
